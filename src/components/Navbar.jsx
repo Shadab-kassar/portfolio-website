@@ -47,7 +47,7 @@ export default function Navbar(props) {
         {
           !menu?"":
         
-        <div className='w-[80%] flex flex-col gap-3 mx-auto pb-3 sm:hidden items-center absolute top-15 left-[10%] py-4 bg-black/60 backdrop-filter backdrop-blur-lg '>
+        <div className='w-[80%] flex flex-col gap-3 mx-auto pb-3 sm:hidden items-center absolute top-15 left-[10%] py-4 backdrop-filter backdrop-blur-xl bg-black/80'>
           <div className='flex flex-col gap-3 [&>*]:text-gray-200 font-semibold [&>*]:hover:text-purple-500'>
             <span onClick={()=>{props.scrolltoSection("about");setmenu(false)}} >About</span>
             <span onClick={()=>{props.scrolltoSection("skill");setmenu(false)}}>Skills</span>

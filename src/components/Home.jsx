@@ -1,5 +1,6 @@
 import React, { forwardRef } from 'react'
 import Logo from '../assets/logo1.png'
+import { Typewriter } from 'react-simple-typewriter'
 
 const Home = forwardRef((props, ref)=>{
   
@@ -11,7 +12,7 @@ const Home = forwardRef((props, ref)=>{
            <h1 className='text-[30px] md:text-[40px] font-bold' >Hi, I am</h1>
            <h1 className='text-[38px] md:text-[50px] font-bold' >Shadab</h1>
            <div className='text-center mt-2'>
-            <p className='text-[25px] font-bold'>I am a <span>Web developer</span></p>
+            <p className='text-[25px] font-bold'>I am a <span className='text-purple-600' ><Typewriter words={['Frontend Developer', 'React Developer', 'UI Designer']} loop={true} cursor cursorStyle="|" typeSpeed={70} deleteSpeed={50} delaySpeed={1500}/></span></p>
            </div>
 
            <p className='my-5'>I recently completed my training in HTML, CSS, JavaScript, and React, and I’m excited to transform designs into clean, responsive, and user-friendly web experiences.
@@ -26,9 +27,6 @@ const Home = forwardRef((props, ref)=>{
             <img className='rounded-full' src={Logo} ></img>
           </div>
         </div>
-
-
-
 
       </div>
     </div>
