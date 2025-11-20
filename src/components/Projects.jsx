@@ -5,6 +5,7 @@ import Blinkitimg from '../assets/projects/blinkit.png'
 import Notebook from '../assets/projects/inotebook.png'
 import Movie from '../assets/projects/movie.png'
 import Swiggy from '../assets/projects/swiggy.png'
+import Github from '../assets/projects/github.png'
 
 const Projects = forwardRef((props, ref) => {
 
@@ -23,6 +24,9 @@ const projects = [
     },
     {
         title:"iNotebook", src:Notebook,  description:"Developed a fully responsive note-taking web application using React.js with secure login and signup functionality. Implemented localStorage-based data handling to store, manage, and retrieve user notes efficiently without a backend. Designed a clean and intuitive UI with dynamic components for creating, editing, and deleting notes. The project demonstrates strong skills in React, component architecture, form handling, client-side authentication, and responsive UI development.",skills:["React","JavaScript","HTML","Tailwind CSS"],github:"https://github.com/Shadab-kassar/Simple-note-app",project:"https://simple-note-app-eta.vercel.app/"
+    },
+    {
+        title:"Github profile detector", src:Github,  description:"GitHub Profile Detector is a sleek, fully-responsive web app built using React and JavaScript, styled with Tailwind CSS. It leverages the GitHub public API to fetch and display real-time profile data—such as user bio, repositories, and activity—when a username is entered. The clean, modern interface adapts beautifully across devices (mobile, tablet, desktop), the app provides a smooth user experience while demonstrating best practices in component-based design, API integration, and responsive web design.",skills:["React","JavaScript","HTML","Tailwind CSS","Api"],github:"https://github.com/Shadab-kassar/github-profile-detector",project:"https://github-profile-detector-iota.vercel.app/"
     },
 ]
 

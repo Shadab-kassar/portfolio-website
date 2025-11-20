@@ -4,7 +4,7 @@ import { IoClose } from "react-icons/io5";
 export default function Projectabout(props) {
   return (
     <div className='fixed -left-0 top-5 z-56 w-[100vw] h-[100%] md:h-[100vh] backdrop-filter backdrop-blur-sm pb-10'>
-      <div className='border border-gray-600 rounded-xl w-[90%] h-[100%] md:w-[50%] mx-auto bg-[#111827] px-3 overflow-scroll'>
+      <div className='border border-gray-600 rounded-xl w-[90%] h-[100%] md:w-[50%] mx-auto bg-[#111827] px-3 overflow-y-scroll'>
         <div className='h-[100%]'>
             <div className='my-2 px-3 w-[100%] flex items-center justify-end'>
                 <IoClose onClick={()=>props.close()} className='font-bold size-6 md:size-6 hover:text-purple-600' ></IoClose>
