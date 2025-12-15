@@ -19,7 +19,7 @@ const Home = forwardRef((props, ref)=>{
 
           As a fresh developer, I bring energy, curiosity, and a strong willingness to grow. I’m looking for opportunities where I can contribute, learn from experienced teammates, and create meaningful user experiences.</p>
 
-          <a target='_blank' href='https://drive.google.com/file/d/1wYT3uwibUpS1vNbc3huzsr__JeJpLBi9/view?usp=drivesdk '><button className='bg-purple-700 hover:bg-purple-900 font-bold px-7 py-3 rounded-4xl'>DOWNLOAD CV</button></a>
+          <a target='_blank' href='https://drive.google.com/file/d/17fE0umtKu4UMa3qQTDDdrFYRmBEhsgEp/view?usp=drivesdk'><button className='bg-purple-700 hover:bg-purple-900 font-bold px-7 py-3 rounded-4xl'>DOWNLOAD CV</button></a>
         </div>
 
         <div className='w-[70%] md:w-[40%] lg:w-[45%] mx-auto flex items-center'>
